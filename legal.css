@@ -1,0 +1,48 @@
+/* Páginas de texto (privacidade, termos, suporte) — mesmas cores da landing */
+:root {
+  --bg: #0c0f0e;
+  --bg-card: #151a18;
+  --line: rgba(255, 255, 255, 0.08);
+  --text: #eef2f0;
+  --text-dim: #a7b1ac;
+  --green: #1d9e75;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+main { max-width: 760px; margin: 0 auto; padding: 40px 16px 80px; }
+
+header { display: flex; align-items: center; gap: 12px; margin-bottom: 40px; }
+header img { height: 28px; width: auto; }
+header a { color: var(--text-dim); text-decoration: none; font-size: 0.9rem; margin-left: auto; }
+
+h1 { font-family: "Sora", system-ui, sans-serif; font-size: clamp(1.8rem, 6vw, 2.4rem); line-height: 1.2; margin-bottom: 8px; }
+h2 { font-family: "Sora", system-ui, sans-serif; font-size: 1.2rem; margin: 36px 0 10px; }
+.updated { color: var(--text-dim); font-size: 0.9rem; margin-bottom: 28px; }
+
+p, li { color: var(--text-dim); }
+p + p { margin-top: 12px; }
+ul { padding-left: 20px; margin: 10px 0; }
+li { margin: 6px 0; }
+strong { color: var(--text); font-weight: 600; }
+a { color: var(--green); }
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 18px 20px;
+  margin: 20px 0;
+}
+
+footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--text-dim); font-size: 0.85rem; }
+footer a { margin-right: 16px; }
